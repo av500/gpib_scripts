@@ -1,0 +1,7 @@
+*.bin
+*.ppm
+*.png
+la_convert_raw
+screen_dump
+venv
+
